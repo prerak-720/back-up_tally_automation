@@ -1,0 +1,63 @@
+{
+  "parse_status": "ok",
+  "extraction_mode": "dynamic",
+  "supplier": {
+    "name": "P-TECH AUTOMATION",
+    "gstin": "24AARFP3485B1Z5",
+    "email": "gp.ptechautomation@gmail.com"
+  },
+  "buyer": {
+    "name": "SHRI SWAMI SAMARTH INDUSTRIES",
+    "gstin": "24ATIPA9665L1ZA"
+  },
+  "invoice": {
+    "number": "24-25/83",
+    "date": "16-May-2024",
+    "all_dates_found": [
+      "16-May-2024"
+    ],
+    "all_numbers_found": [
+      "24-25/83"
+    ]
+  },
+  "line_items": [
+    {
+      "item_name": "1HP 220V AC TECH",
+      "hsn_sac": "85044010",
+      "quantity": 1,
+      "unit": "Nos",
+      "price_per_unit": 5400.0,
+      "taxable_amount": 5400.0,
+      "cgst_rate_percent": 9.0,
+      "cgst_amount": 486.0,
+      "sgst_rate_percent": 9.0,
+      "sgst_amount": 486.0,
+      "amount": 6372.0,
+      "description": "1HP 220V AC TECH",
+      "rate": 5400.0
+    }
+  ],
+  "summary": {
+    "total_quantity": 1,
+    "taxable_amount": 5400.0,
+    "cgst_total": 486.0,
+    "sgst_total": 486.0,
+    "tax_total": 972.0,
+    "grand_total": 6372.0
+  },
+  "taxes": {
+    "cgst": 486.0,
+    "sgst": 486.0,
+    "total_tax": 972.0
+  },
+  "totals": {
+    "taxable_amount": 5400.0,
+    "subtotal": 5400.0,
+    "grand_total": 6372.0,
+    "amount_in_words": ""
+  },
+  "bank": {
+    "ifsc": "ICIC0000844"
+  },
+  "confidence": "high"
+}

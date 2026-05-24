@@ -1,0 +1,28 @@
+﻿LINES:
+  0: [Item name                      | HSN/SAC| Quantity) Price/ unit       Master         cGsT         SGST| Amount]
+  1: [@hF")0.25HP 3PH 1400RPM                                                      =             2477        2477           iE]
+  2: [| ELECTRIC MOTOR            jee                    2) %2.650) 5300} gay] waxy} = 5254]
+  3: [THP 3PH 1400RPM           |                                                                   2756         z 736)]
+  4: [ELECTRIC MOTOR            | 8501                      2        24200       8,400         (9.0%)        (9.0%)|      29,9]
+  5: [|                                                                                              i}]
+  6: [|                                               |                                          - |]
+  7: [Li ees     | €13,700/ 1,233 1,283) 16,166]
+  8: [9.0% | ]
+
+Anchors:
+  Anchor 1: @hF")0.25HP 3PH 1400RPM                                     
+  Anchor 2: | ELECTRIC MOTOR            jee                    2) %2.650
+  Anchor 4: ELECTRIC MOTOR            | 8501                      2     
+  STOP at 7: Li ees     | €13,700/ 1,233 1,283) 16,166
+stop_idx=7
+merged anchors: [1, 4]
+
+GROUP 0 (lines 1..3):
+'@hF")0.25HP 3PH 1400RPM                                                      =             2477        2477           iE | ELECTRIC MOTOR            jee                    2) %2.650) 5300} gay] waxy} = 5254 THP 3PH 1400RPM           |                                                                  '
+  amounts: [2650.0, 2477.0, 5300.0, 5254.0, 2756.0]
+  fit: {'cgst': 477.0, 'sgst': 477.0, 'taxable': 5254.0, 'amount': 6208.0, 'price': 2627.0, 'fit_error': 0.17132075471698113}
+
+GROUP 1 (lines 4..6):
+'ELECTRIC MOTOR            | 8501                      2        24200       8,400         (9.0%)        (9.0%)|      29,912 |                                                                                              i} |                                               |                              '
+  amounts: [24200.0, 8400.0, 29912.0]
+  fit: {'cgst': 4200.0, 'sgst': 4200.0, 'taxable': 29912.0, 'amount': 38312.0, 'price': 14956.0, 'fit_error': 0.280823749665686}

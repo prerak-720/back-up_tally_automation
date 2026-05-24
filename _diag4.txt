@@ -1,0 +1,10 @@
+﻿Total lines: 9
+  0 anc=0 stop=0 hdr=1 | Item name                      | HSN/SAC| Quantity) Price/ unit       Master         cGsT         SGST| Amount
+  1 anc=1 stop=0 hdr=0 | @hF")0.25HP 3PH 1400RPM                                                      =             2477        2477   
+  2 anc=1 stop=0 hdr=0 | | ELECTRIC MOTOR            jee                    2) %2.650) 5300} gay] waxy} = 5254
+  3 anc=0 stop=0 hdr=0 | THP 3PH 1400RPM           |                                                                   2756         z 7
+  4 anc=1 stop=0 hdr=0 | ELECTRIC MOTOR            | 8501                      2        24200       8,400         (9.0%)        (9.0%)|
+  5 anc=0 stop=0 hdr=0 | |                                                                                              i}
+  6 anc=0 stop=0 hdr=0 | |                                               |                                          - |
+  7 anc=0 stop=1 hdr=0 | Li ees     | €13,700/ 1,233 1,283) 16,166
+  8 anc=0 stop=0 hdr=0 | 9.0% | 

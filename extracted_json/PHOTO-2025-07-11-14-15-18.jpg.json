@@ -1,0 +1,81 @@
+{
+  "parse_status": "ok",
+  "extraction_mode": "dynamic",
+  "supplier": {
+    "name": "R Sons Engineering Company",
+    "gstin": "24FYTPS644381Z1",
+    "email": ""
+  },
+  "buyer": {
+    "name": "SHRI SWAMI SAMARTH INDUSTRIES",
+    "gstin": "24ATIPA9665L1ZA"
+  },
+  "invoice": {
+    "number": "RS/24-25/23",
+    "date": "29-04-2024",
+    "all_dates_found": [
+      "29-04-2024"
+    ],
+    "all_numbers_found": [
+      "RS/24-25/23",
+      "24-25/23"
+    ]
+  },
+  "line_items": [
+    {
+      "item_name": "0.25HP 3PH 1400RPM ELECTRIC MOTOR",
+      "hsn_sac": "8501",
+      "quantity": 2,
+      "unit": "Nos",
+      "price_per_unit": 2650.0,
+      "taxable_amount": 5300.0,
+      "cgst_rate_percent": 9.0,
+      "cgst_amount": 477.0,
+      "sgst_rate_percent": 9.0,
+      "sgst_amount": 477.0,
+      "amount": 6254.0,
+      "description": "0.25HP 3PH 1400RPM ELECTRIC MOTOR",
+      "rate": 2650.0
+    },
+    {
+      "item_name": "1HP 3PH 1400RPM ELECTRIC MOTOR",
+      "hsn_sac": "8501",
+      "quantity": 2,
+      "unit": "Nos",
+      "price_per_unit": 4200.0,
+      "taxable_amount": 8400.0,
+      "cgst_rate_percent": 14.7,
+      "cgst_amount": 1233.0,
+      "sgst_rate_percent": 14.7,
+      "sgst_amount": 1233.0,
+      "amount": 9912.0,
+      "description": "1HP 3PH 1400RPM ELECTRIC MOTOR",
+      "rate": 4200.0
+    }
+  ],
+  "summary": {
+    "total_quantity": 4,
+    "taxable_amount": 13700.0,
+    "cgst_total": 1710.0,
+    "sgst_total": 1233.0,
+    "tax_total": 2943.0,
+    "grand_total": 16166.0
+  },
+  "taxes": {
+    "cgst": 1710.0,
+    "sgst": 1233.0,
+    "total_tax": 2943.0
+  },
+  "totals": {
+    "taxable_amount": 13700.0,
+    "subtotal": 13700.0,
+    "grand_total": 16166.0,
+    "amount_in_words": ""
+  },
+  "bank": {
+    "bank_name": "Kotak Mahindra Bank Limited",
+    "account_no": "1548193742",
+    "ifsc": "KKBK0002572"
+  },
+  "confidence": "high"
+}
